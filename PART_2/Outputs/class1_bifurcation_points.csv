@@ -1,0 +1,2 @@
+kind,I_stim,V_equilibrium,w_equilibrium,determinant,trace,eigenvalue_1_real,eigenvalue_2_real,equilibrium_residual,observed_lower,observed_upper,within_observed_bracket,first_derivative,second_derivative,nondegeneracy_verified,saddle_node_verified
+Saddle-node,36.74026878405357,-41.33808533318912,0.0002566303770366041,1.5874010508322338e-15,-0.5719167386475367,-2.7755575615628914e-15,-0.5719167386475339,2.609024107869118e-15,36.74,36.75,True,-1.5839418665564153e-08,-0.18474191847417387,True,True
